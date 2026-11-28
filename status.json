@@ -1,9 +1,9 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "live": {
     "com.sasonsason.pawsort": false,
     "com.sasonsason.pawse": true,
-    "com.sasonsason.pawmahjong": false,
+    "com.sasonsason.pawmahjong": true,
     "com.sasonsason.iamdog": true,
     "com.dobimath.app": true
   }
