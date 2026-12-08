@@ -1,7 +1,7 @@
 {
   "checked": "2026-12-08",
   "live": {
-    "com.sasonsason.pawsort": false,
+    "com.sasonsason.pawsort": true,
     "com.sasonsason.pawse": true,
     "com.sasonsason.pawmahjong": true,
     "com.sasonsason.iamdog": true,
