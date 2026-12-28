@@ -90,6 +90,25 @@
         "ja": "犬と猫のカラフルなピクセルパズル。あなたのペットもパズルになります",
         "zh": "缤纷的猫狗像素拼图，你的宠物也能变成拼图"
       }
+    },
+    {
+      "id": "com.sasonsason.pawrunners",
+      "name": "PAW RUNNERS",
+      "emoji": "🏃",
+      "icon": "icons/com.sasonsason.pawrunners.webp",
+      "public": false,
+      "kids": false,
+      "desc": {
+        "en": "Run with 3D dogs through 8 worlds: jump, slide, unleash powers",
+        "he": "רצים עם כלבים בתלת ממד דרך 8 עולמות: קופצים, מחליקים ומפעילים כוחות",
+        "ru": "Бег с 3D-собаками по 8 мирам: прыжки, подкаты и суперсилы",
+        "ar": "اركض مع كلاب ثلاثية الأبعاد عبر 8 عوالم: اقفز وانزلق وأطلق القوى",
+        "es": "Corre con perros en 3D por 8 mundos: salta, deslízate y usa poderes",
+        "fr": "Cours avec des chiens en 3D dans 8 mondes : saute, glisse, libère tes pouvoirs",
+        "tr": "3D köpeklerle 8 dünyada koş: zıpla, kay, güçlerini kullan",
+        "ja": "3Dの犬と8つのワールドを走ろう。ジャンプ、スライド、パワー全開",
+        "zh": "和3D狗狗跑遍8个世界：跳跃、滑行、释放能力"
+      }
     }
   ],
   "strings": {
