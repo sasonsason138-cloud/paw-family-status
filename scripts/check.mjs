@@ -3,14 +3,8 @@
 // so an app that reaches production shows a "Get" link everywhere with no new app version.
 import fs from "node:fs";
 
-const APPS = [
-  "com.sasonsason.pawsort",
-  "com.sasonsason.pawse",
-  "com.sasonsason.pawmahjong",
-  "com.sasonsason.iamdog",
-  "com.dobimath.app",
-  "com.sasonsason.pawpixel",
-];
+// The ids come from the shared list, so a new app is added in one place only.
+const APPS = JSON.parse(fs.readFileSync("family.json", "utf8")).apps.map((a) => a.id);
 
 async function isLive(id) {
   // Two tries; a page that answers 200 is public, 404 means still in testing.

@@ -1,0 +1,121 @@
+{
+  "_about": "PAW family list. Edit PAW-family/family.json and run publish.mjs, not this copy.",
+  "updated": "2026-12-28",
+  "apps": [
+    {
+      "id": "com.sasonsason.pawsort",
+      "name": "PAW SORT",
+      "emoji": "🧩",
+      "icon": "icons/com.sasonsason.pawsort.webp",
+      "public": true,
+      "kids": false,
+      "desc": {
+        "en": "Sort cute pets into place in cozy puzzle levels",
+        "he": "ממיינים חיות חמודות למקום בשלבי פאזל נעימים",
+        "ru": "Расставляй милых питомцев по местам в уютных головоломках",
+        "ar": "رتّب الحيوانات اللطيفة في أماكنها في ألغاز مريحة"
+      }
+    },
+    {
+      "id": "com.sasonsason.pawse",
+      "name": "PAWZA",
+      "emoji": "🍬",
+      "icon": "icons/com.sasonsason.pawse.webp",
+      "public": true,
+      "kids": false,
+      "desc": {
+        "en": "Sweet match-3 with puppies",
+        "he": "משחק התאמה מתוק עם גורים",
+        "ru": "Сладкие «три в ряд» со щенками",
+        "ar": "لعبة مطابقة لطيفة مع الجراء"
+      }
+    },
+    {
+      "id": "com.sasonsason.pawmahjong",
+      "name": "PAW Mahjong",
+      "emoji": "🀄",
+      "icon": "icons/com.sasonsason.pawmahjong.webp",
+      "public": true,
+      "kids": false,
+      "desc": {
+        "en": "Pet photo mahjong, calm and cozy",
+        "he": "מהג'ונג עם תמונות של חיות, רגוע ונעים",
+        "ru": "Маджонг с фото питомцев",
+        "ar": "ماهجونغ بصور الحيوانات"
+      }
+    },
+    {
+      "id": "com.sasonsason.iamdog",
+      "name": "I AM DOG",
+      "emoji": "🐕",
+      "icon": "icons/com.sasonsason.iamdog.webp",
+      "public": true,
+      "kids": false,
+      "desc": {
+        "en": "Be a dog and explore whole worlds",
+        "he": "להיות כלב ולחקור עולמות שלמים",
+        "ru": "Стань собакой и исследуй миры",
+        "ar": "كن كلباً واستكشف عوالم كاملة"
+      }
+    },
+    {
+      "id": "com.dobimath.app",
+      "name": "Dobi Learning Math",
+      "emoji": "🔢",
+      "icon": "icons/com.dobimath.app.webp",
+      "public": true,
+      "kids": true,
+      "desc": {
+        "en": "Math learning with Dobi the dog, for kids",
+        "he": "לומדים חשבון עם הכלב דובי, לילדים",
+        "ru": "Математика с пёсиком Доби для детей",
+        "ar": "تعلّم الحساب مع الكلب دوبي للأطفال"
+      }
+    },
+    {
+      "id": "com.sasonsason.pawpixel",
+      "name": "Paw Pixel",
+      "emoji": "🎨",
+      "icon": "icons/com.sasonsason.pawpixel.webp",
+      "public": false,
+      "kids": false,
+      "desc": {
+        "en": "Colorful pixel puzzles with dogs and cats, and your own pet becomes a puzzle",
+        "he": "פאזל פיקסלים צבעוני עם כלבים וחתולים, והחיה שלכם הופכת לפאזל",
+        "ru": "Яркие пиксельные пазлы с собаками и кошками, а ваш питомец становится пазлом",
+        "ar": "ألغاز بكسل ملوّنة مع الكلاب والقطط، وحيوانك الأليف يصبح لغزاً",
+        "es": "Puzles de píxeles llenos de color con perros y gatos, y tu mascota se convierte en un puzle",
+        "fr": "Des puzzles de pixels colorés avec chiens et chats, et votre animal devient un puzzle",
+        "tr": "Köpekler ve kedilerle rengârenk piksel bulmacalar; kendi dostun da bulmacaya dönüşür",
+        "ja": "犬と猫のカラフルなピクセルパズル。あなたのペットもパズルになります",
+        "zh": "缤纷的猫狗像素拼图，你的宠物也能变成拼图"
+      }
+    }
+  ],
+  "strings": {
+    "title": {
+      "en": "The PAW family",
+      "he": "משפחת PAW",
+      "ru": "Семья PAW",
+      "ar": "عائلة PAW"
+    },
+    "sub": {
+      "en": "More games with cats and dogs, from the same studio.",
+      "he": "עוד משחקים עם כלבים וחתולים, מאותו בית.",
+      "ru": "Ещё игры с кошками и собаками от той же студии.",
+      "ar": "ألعاب أخرى مع القطط والكلاب من نفس الاستوديو."
+    },
+    "get": {
+      "en": "Get",
+      "he": "להורדה",
+      "ru": "Скачать",
+      "ar": "تنزيل"
+    },
+    "soon": {
+      "en": "Coming soon",
+      "he": "בקרוב",
+      "ru": "Скоро",
+      "ar": "قريباً"
+    }
+  }
+}

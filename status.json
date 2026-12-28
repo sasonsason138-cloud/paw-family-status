@@ -5,6 +5,7 @@
     "com.sasonsason.pawse": true,
     "com.sasonsason.pawmahjong": true,
     "com.sasonsason.iamdog": true,
-    "com.dobimath.app": true
+    "com.dobimath.app": true,
+    "com.sasonsason.pawpixel": false
   }
 }
