@@ -9,6 +9,7 @@ const APPS = [
   "com.sasonsason.pawmahjong",
   "com.sasonsason.iamdog",
   "com.dobimath.app",
+  "com.sasonsason.pawpixel",
 ];
 
 async function isLive(id) {
