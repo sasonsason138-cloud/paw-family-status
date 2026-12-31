@@ -13,7 +13,12 @@
         "en": "Sort cute pets into place in cozy puzzle levels",
         "he": "ממיינים חיות חמודות למקום בשלבי פאזל נעימים",
         "ru": "Расставляй милых питомцев по местам в уютных головоломках",
-        "ar": "رتّب الحيوانات اللطيفة في أماكنها في ألغاز مريحة"
+        "ar": "رتّب الحيوانات اللطيفة في أماكنها في ألغاز مريحة",
+        "ja": "かわいい動物を並べる、ほっこりパズル",
+        "zh": "在温馨的谜题关卡中把可爱的宠物归位",
+        "tr": "Sevimli hayvanları rahatlatıcı bulmacalarda yerlerine diz",
+        "fr": "Range des animaux mignons dans des niveaux de puzzle douillets",
+        "es": "Coloca mascotas adorables en niveles de puzle acogedores"
       }
     },
     {
@@ -27,7 +32,12 @@
         "en": "Sweet match-3 with puppies",
         "he": "משחק התאמה מתוק עם גורים",
         "ru": "Сладкие «три в ряд» со щенками",
-        "ar": "لعبة مطابقة لطيفة مع الجراء"
+        "ar": "لعبة مطابقة لطيفة مع الجراء",
+        "ja": "子犬といっしょのあまいマッチ3パズル",
+        "zh": "和小狗一起玩的甜蜜三消",
+        "tr": "Yavru köpeklerle tatlı bir eşleştirme oyunu",
+        "fr": "Un match-3 tout doux avec des chiots",
+        "es": "Un dulce juego de combinar con cachorros"
       }
     },
     {
@@ -41,7 +51,12 @@
         "en": "Pet photo mahjong, calm and cozy",
         "he": "מהג'ונג עם תמונות של חיות, רגוע ונעים",
         "ru": "Маджонг с фото питомцев",
-        "ar": "ماهجونغ بصور الحيوانات"
+        "ar": "ماهجونغ بصور الحيوانات",
+        "ja": "ペットの写真で遊ぶ、のんびり麻雀",
+        "zh": "宠物照片麻将，轻松惬意",
+        "tr": "Evcil hayvan fotoğraflı, sakin mahjong",
+        "fr": "Un mahjong photo d'animaux, calme et douillet",
+        "es": "Mahjong con fotos de mascotas, tranquilo y acogedor"
       }
     },
     {
@@ -55,7 +70,12 @@
         "en": "Be a dog and explore whole worlds",
         "he": "להיות כלב ולחקור עולמות שלמים",
         "ru": "Стань собакой и исследуй миры",
-        "ar": "كن كلباً واستكشف عوالم كاملة"
+        "ar": "كن كلباً واستكشف عوالم كاملة",
+        "es": "Sé un perro y explora mundos enteros",
+        "fr": "Deviens un chien et explore des mondes entiers",
+        "tr": "Bir köpek ol ve koca dünyaları keşfet",
+        "ja": "犬になって、いろいろな世界を探検しよう",
+        "zh": "化身狗狗，探索一个个精彩世界"
       }
     },
     {
@@ -69,7 +89,12 @@
         "en": "Math learning with Dobi the dog, for kids",
         "he": "לומדים חשבון עם הכלב דובי, לילדים",
         "ru": "Математика с пёсиком Доби для детей",
-        "ar": "تعلّم الحساب مع الكلب دوبي للأطفال"
+        "ar": "تعلّم الحساب مع الكلب دوبي للأطفال",
+        "ja": "犬のドビといっしょに学ぶ子ども向け算数",
+        "zh": "和狗狗多比一起学数学，适合儿童",
+        "tr": "Köpek Dobi ile çocuklar için matematik",
+        "fr": "Les maths avec Dobi le chien, pour les enfants",
+        "es": "Matemáticas con el perro Dobi, para niños"
       }
     },
     {
@@ -84,11 +109,11 @@
         "he": "פאזל פיקסלים צבעוני עם כלבים וחתולים, והחיה שלכם הופכת לפאזל",
         "ru": "Яркие пиксельные пазлы с собаками и кошками, а ваш питомец становится пазлом",
         "ar": "ألغاز بكسل ملوّنة مع الكلاب والقطط، وحيوانك الأليف يصبح لغزاً",
-        "es": "Puzles de píxeles llenos de color con perros y gatos, y tu mascota se convierte en un puzle",
-        "fr": "Des puzzles de pixels colorés avec chiens et chats, et votre animal devient un puzzle",
-        "tr": "Köpekler ve kedilerle rengârenk piksel bulmacalar; kendi dostun da bulmacaya dönüşür",
         "ja": "犬と猫のカラフルなピクセルパズル。あなたのペットもパズルになります",
-        "zh": "缤纷的猫狗像素拼图，你的宠物也能变成拼图"
+        "zh": "缤纷的猫狗像素拼图，你的宠物也能变成拼图",
+        "tr": "Köpekler ve kedilerle rengârenk piksel bulmacalar; kendi dostun da bulmacaya dönüşür",
+        "fr": "Des puzzles de pixels colorés avec chiens et chats, et votre animal devient un puzzle",
+        "es": "Puzles de píxeles llenos de color con perros y gatos, y tu mascota se convierte en un puzle"
       }
     },
     {
@@ -116,25 +141,45 @@
       "en": "The PAW family",
       "he": "משפחת PAW",
       "ru": "Семья PAW",
-      "ar": "عائلة PAW"
+      "ar": "عائلة PAW",
+      "ja": "PAWファミリー",
+      "zh": "PAW家族",
+      "tr": "PAW ailesi",
+      "fr": "La famille PAW",
+      "es": "La familia PAW"
     },
     "sub": {
       "en": "More games with cats and dogs, from the same studio.",
       "he": "עוד משחקים עם כלבים וחתולים, מאותו בית.",
       "ru": "Ещё игры с кошками и собаками от той же студии.",
-      "ar": "ألعاب أخرى مع القطط والكلاب من نفس الاستوديو."
+      "ar": "ألعاب أخرى مع القطط والكلاب من نفس الاستوديو.",
+      "ja": "同じスタジオの、犬とネコのゲームをもっと。",
+      "zh": "同一工作室出品的更多猫狗游戏。",
+      "tr": "Aynı stüdyodan kedi ve köpekli daha fazla oyun.",
+      "fr": "D'autres jeux avec des chats et des chiens, du même studio.",
+      "es": "Más juegos con gatos y perros, del mismo estudio."
     },
     "get": {
       "en": "Get",
       "he": "להורדה",
       "ru": "Скачать",
-      "ar": "تنزيل"
+      "ar": "تنزيل",
+      "ja": "入手",
+      "zh": "下载",
+      "tr": "İndir",
+      "fr": "Obtenir",
+      "es": "Obtener"
     },
     "soon": {
       "en": "Coming soon",
       "he": "בקרוב",
       "ru": "Скоро",
-      "ar": "قريباً"
+      "ar": "قريباً",
+      "ja": "近日公開",
+      "zh": "即将推出",
+      "tr": "Yakında",
+      "fr": "Bientôt",
+      "es": "Próximamente"
     }
   }
 }
