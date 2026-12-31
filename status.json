@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "live": {
     "com.sasonsason.pawsort": true,
     "com.sasonsason.pawse": true,
     "com.sasonsason.pawmahjong": true,
     "com.sasonsason.iamdog": true,
     "com.dobimath.app": true,
-    "com.sasonsason.pawpixel": false,
+    "com.sasonsason.pawpixel": true,
     "com.sasonsason.pawrunners": false
   }
 }

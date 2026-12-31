@@ -1,6 +1,6 @@
 {
   "_about": "PAW family list. Edit PAW-family/family.json and run publish.mjs, not this copy.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "apps": [
     {
       "id": "com.sasonsason.pawsort",
@@ -77,7 +77,7 @@
       "name": "Paw Pixel",
       "emoji": "🎨",
       "icon": "icons/com.sasonsason.pawpixel.webp",
-      "public": false,
+      "public": true,
       "kids": false,
       "desc": {
         "en": "Colorful pixel puzzles with dogs and cats, and your own pet becomes a puzzle",
